@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promociones</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+  <div class="logo">
+    <img src="imagenes/logo.png" alt="Logo Punto N">
+  </div>
+  <nav>
+    <ul>
+        <li><a href="index.html#inicio">Inicio</a></li>
+        <li><a href="index.html#nosotros">Nosotros</a></li>
+        <li><a href="index.html#productos">Productos</a></li>
+         <li><a href="promociones.html">Promociones</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section>
+    <h1 class="titulo-promos">Promociones Especiales</h1>
+    <p class="texto-promos">Elegí tu producto artesanal favorito y descubrí cuánto podés ahorrar 💫</p>
+    <ul class="promos">
+      <li><strong>Promo 1:</strong> 3x2 en cestos</li>
+      <li><strong>Promo 2:</strong> 50% en la segunda cuna</li>
+      <li><strong>Promo 3:</strong> 20% de descuento llevando una cuna y un catre</li>
+    </ul>
+    <p class="importante"> <em>Importante:</em> Las promociones no son acumulables. <br>
+           Si tu compra cumple con más de una promo, se aplicará <br>
+           automáticamente la que te otorgue el mayor descuento.</p>
+  </section>
+
+  <section class="promo-form">
+ <h2>Calculá tu promoción</h2>
+    <div>
+      <label for="cantidadCesto">Cestos:</label>
+      <input type="number" id="cantidadCesto" min="0" value="0">
+    </div>
+    <div>
+      <label for="cantidadCuna">Cunas:</label>
+      <input type="number" id="cantidadCuna" min="0" value="0">
+    </div>
+    <div>
+      <label for="cantidadCatre">Catres:</label>
+      <input type="number" id="cantidadCatre" min="0" value="0">
+    </div>
+    <button onclick="calcularPromo()">Calcular promoción</button>
+    <div id="resultado"></div>
+  </section>
+
+  <footer>
+    <p>&copy; 2024 Punto.N - Todos los derechos reservados.</p>
+  </footer>
+  <script src="promociones.js"></script>
+</body>
+</html>
